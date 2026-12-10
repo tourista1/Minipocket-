@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#306230" />
+  <title>MochiPocket</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <strong id="stage">Œuf</strong>
+      <button id="themeBtn" type="button">Olive</button>
+    </header>
+
+    <section class="lcd-wrap">
+      <canvas id="lcd" width="96" height="64" aria-label="Écran du jeu"></canvas>
+    </section>
+
+    <section class="bars" aria-label="Jauges">
+      <div><span>Faim</span><i id="bHunger"></i></div>
+      <div><span>Humeur</span><i id="bMood"></i></div>
+      <div><span>Énergie</span><i id="bEnergy"></i></div>
+      <div><span>Propre</span><i id="bClean"></i></div>
+    </section>
+
+    <section id="foodMenu" class="food-menu" hidden aria-label="Choisir un aliment">
+      <button type="button" data-food="rice" aria-label="Riz"><canvas width="10" height="10"></canvas></button>
+      <button type="button" data-food="berry" aria-label="Baie"><canvas width="10" height="10"></canvas></button>
+      <button type="button" data-food="soup" aria-label="Soupe"><canvas width="10" height="10"></canvas></button>
+    </section>
+
+    <nav class="actions">
+      <button id="btnFeed" type="button">Nourrir</button>
+      <button id="btnPlay" type="button">Jouer</button>
+      <button id="btnClean" type="button">Laver</button>
+      <button id="btnSleep" type="button">Dodo</button>
+    </nav>
+  </main>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
